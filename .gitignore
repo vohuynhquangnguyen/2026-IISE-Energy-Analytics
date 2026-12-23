@@ -2,3 +2,8 @@ data/
 results/
 *.pyc
 __pycache__/
+evaluation/__pycache__/__init__.cpython-314.pyc
+evaluation/__pycache__/__init__.cpython-314.pyc
+evaluation/__pycache__/metrics.cpython-314.pyc
+models/__pycache__/sarimax.cpython-314.pyc
+models/__pycache__/seq2seq.cpython-314.pyc
