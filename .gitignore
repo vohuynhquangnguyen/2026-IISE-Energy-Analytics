@@ -9,3 +9,4 @@ models/__pycache__/sarimax.cpython-314.pyc
 models/__pycache__/seq2seq.cpython-314.pyc
 *.pyc
 *.pyc
+*.pyc
